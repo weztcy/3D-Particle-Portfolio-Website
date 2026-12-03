@@ -2,6 +2,7 @@
 
 import React, { useState, useMemo, useEffect } from "react";
 import { IoIosCloudOutline } from "react-icons/io";
+import { IoLogoTableau } from "react-icons/io5";
 import { GiWingfoot } from "react-icons/gi";
 import { MdOutlineWeb } from "react-icons/md";
 import {
@@ -1152,7 +1153,7 @@ function DomainsSection({
       case "Microsoft Power BI":
         return BiBarChartSquare;
       case "Tableau":
-        return LineChart;
+        return IoLogoTableau;
       case "Business Intelligence (BI)":
         return PieChart;
       case "Dashboard Development":
