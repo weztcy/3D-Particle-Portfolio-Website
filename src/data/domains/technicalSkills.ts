@@ -1009,14 +1009,6 @@ export const SKILL_MATRIX: SkillItem[] = [
     roleContext: "Type-safe AI agent SDKs, full-stack LLM apps, schema validation & tool definitions",
   },
   {
-    name: "JavaScript",
-    category: "artificial-intelligence",
-    skillType: "tech-stack",
-    level: 95,
-    experience: calcExp(2025),
-    roleContext: "Asynchronous runtime execution, streaming UI interfaces & client-side model integrations",
-  },
-  {
     name: "SQL",
     category: "artificial-intelligence",
     skillType: "tech-stack",
@@ -1153,7 +1145,7 @@ export const SKILL_MATRIX: SkillItem[] = [
     roleContext: "Data-in-memory RAG framework, multi-source chunking, document parsing & instant retrieval",
   },
   {
-    name: "PostgreSQL + pgvector",
+    name: "pgvector",
     category: "artificial-intelligence",
     skillType: "tech-stack",
     level: 95,
@@ -1247,14 +1239,6 @@ export const SKILL_MATRIX: SkillItem[] = [
     level: 93,
     experience: calcExp(2025),
     roleContext: "Asynchronous event-driven backend runtimes, WebSocket streams & AI tool-calling servers",
-  },
-  {
-    name: "NestJS",
-    category: "artificial-intelligence",
-    skillType: "tech-stack",
-    level: 92,
-    experience: calcExp(2025),
-    roleContext: "Enterprise TypeScript backend framework, modular architecture & AI agent microservice backends",
   },
   {
     name: "Streamlit",
@@ -1527,7 +1511,7 @@ export const SKILL_MATRIX: SkillItem[] = [
     roleContext: "Gradient boosting on decision trees with native categorical feature support & minimal tuning",
   },
   {
-    name: "imbalanced-learn",
+    name: "Imbalanced Learn",
     category: "machine-learning",
     skillType: "tech-stack",
     level: 92,
@@ -1597,14 +1581,6 @@ export const SKILL_MATRIX: SkillItem[] = [
     level: 95,
     experience: calcExp(2025),
     roleContext: "Pretrained transformer inference, tokenization, PEFT/LoRA fine-tuning & model hub integrations",
-  },
-  {
-    name: "Hugging Face Datasets",
-    category: "machine-learning",
-    skillType: "tech-stack",
-    level: 94,
-    experience: calcExp(2025),
-    roleContext: "Fast streaming of large-scale ML datasets, Arrow format memory mapping & preprocessing pipelines",
   },
   {
     name: "Hugging Face Tokenizers",

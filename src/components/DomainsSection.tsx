@@ -147,6 +147,7 @@ import {
   SiAnthropic,
   SiDeepseek,
   SiDify,
+  SiCursor,
 } from "react-icons/si";
 import { FaAws, FaJava, FaShieldHalved, FaBroom, FaScaleUnbalanced } from "react-icons/fa6";
 import {
@@ -993,6 +994,7 @@ function DomainsSection({
         return TbCpu;
       case "FastAPI":
         return SiFastapi;
+      case "pgvector":
       case "PostgreSQL + pgvector":
         return SiPostgresql;
       case "Pinecone":
@@ -1054,7 +1056,7 @@ function DomainsSection({
       case "Chainlit":
         return MessageSquare;
       case "Cursor":
-        return TbCursorText;
+        return SiCursor;
       case "Claude Code":
         return SiAnthropic;
       case "DeepSeek Harness":
@@ -1648,6 +1650,7 @@ function DomainsSection({
         return TbMatrix;
       case "CatBoost":
         return SiBoost;
+      case "Imbalanced Learn":
       case "imbalanced-learn":
         return FaScaleUnbalanced;
       case "Feature-engine":
@@ -1713,6 +1716,7 @@ function DomainsSection({
         return TbVector;
       case "Pinecone":
         return TbDatabaseSearch;
+      case "pgvector":
       case "pgvector":
       case "PostgreSQL + pgvector":
         return SiPostgresql;
